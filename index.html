@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xerse - Registration Portal</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+      <div class="loading-content">
+        <div class="logo-animation">
+          <img src="./assets/logo.png" alt="Xerse Logo" class="loading-logo" />
+        </div>
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Initializing Xerse Portal...</p>
+      </div>
+    </div>
+
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+      <div class="container animated-container">
+        <!-- Header Section -->
+        <div class="header-section">
+          <div class="logo-container">
+            <img src="./assets/logo.png" alt="Xerse Logo" class="main-logo" />
+            <div class="logo-glow"></div>
+          </div>
+          <h1 class="main-title">
+            <span class="text-animation">Welcome</span>
+            <!-- <span class="brand-name">T Xerse</span> -->
+          </h1>
+          <h2 class="subtitle">Registration Portal</h2>
+        </div>
+
+        <!-- Description Section -->
+        <div class="description-section">
+          <p class="description-text">
+            <i class="fas fa-rocket"></i>
+            Register now to become a part of the <strong>Xerse family</strong> and be the first to
+            access our exclusive services. Gain early access to Games, innovative projects,
+            special updates, and opportunities to collaborate with us.
+          </p>
+        </div>
+
+        <!-- Registration Form -->
+        <form id="registrationForm" class="registration-form" action="https://formsubmit.co/tauseefyusuf77@gmail.com" method="POST" enctype="multipart/form-data">
+          <!-- FormSubmit Configuration (FREE file uploads!) -->
+          <input type="hidden" name="_subject" value="🎯 New Xerse Registration with Files">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="thank-you.html">
+          
+          <!-- Auto Response -->
+          <input type="hidden" name="_autoresponse" value="🎉 Welcome to the Xerse Family!
+
+Dear registrant,
+
+Thank you for registering with Xerse! We're excited to have you join our community.
+
+✅ REGISTRATION CONFIRMED
+Your application has been successfully received and is now under review.
+
+🔍 WHAT'S NEXT:
+• Our team will review your application within 3-5 business days  
+• You'll receive updates via email
+• Keep an eye on your inbox for further communications
+
+📞 NEED HELP?
+Email: tauseefyusuf77@gmail.com
+
+Best regards,
+The Xerse Team">
+
+Dear registrant,
+
+Thank you for registering with Xerse! We're excited to have you join our community.
+
+✅ REGISTRATION CONFIRMED
+Your application has been successfully received and is now under review.
+
+🔍 WHAT'S NEXT:
+• Our team will review your application within 3-5 business days
+• You'll receive updates via email
+• Keep an eye on your inbox for further communications
+
+📞 NEED HELP?
+Email: tauseefyusuf77@gmail.com
+
+Welcome aboard! We're looking forward to having you as part of the Xerse innovation journey.
+
+Best regards,
+The Xerse Team 💙">>
+          <!-- Personal Information Section -->
+          <div class="form-section">
+            <h3 class="section-title">
+              <i class="fas fa-user"></i>
+              Personal Information
+            </h3>
+            
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-user input-icon"></i>
+                <input type="text" id="fullName" name="fullName" placeholder="Full Name" required />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-envelope input-icon"></i>
+                <input type="email" id="email" name="email" placeholder="Email Address" required/>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-phone input-icon"></i>
+                <input type="tel" id="phone" name="phone" placeholder="Phone Number" required/>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-birthday-cake input-icon"></i>
+                <input type="date" id="dob" name="dob" placeholder="Date of Birth" required/>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-venus-mars input-icon"></i>
+                <select id="gender" name="gender" required>
+                  <option value="">Select Gender</option>
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                  <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Address Information -->
+          <div class="form-section">
+            <h3 class="section-title">
+              <i class="fas fa-map-marker-alt"></i>
+              Address Information
+            </h3>
+            
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-home input-icon"></i>
+                <input type="text" id="address" name="address" placeholder="Complete Address" required/>
+              </div>
+            </div>
+
+            <div class="address-row">
+              <div class="input-group half-width">
+                <div class="input-wrapper">
+                  <i class="fas fa-city input-icon"></i>
+                  <input type="text" id="city" name="city" placeholder="City" required/>
+                </div>
+              </div>
+              <div class="input-group half-width">
+                <div class="input-wrapper">
+                  <i class="fas fa-map input-icon"></i>
+                  <input type="text" id="state" name="state" placeholder="State" required/>
+                </div>
+              </div>
+            </div>
+
+            <div class="address-row">
+              <div class="input-group half-width">
+                <div class="input-wrapper">
+                  <i class="fas fa-globe input-icon"></i>
+                  <input type="text" id="country" name="country" placeholder="Country" required/>
+                </div>
+              </div>
+              <div class="input-group half-width">
+                <div class="input-wrapper">
+                  <i class="fas fa-mail-bulk input-icon"></i>
+                  <input type="text" id="zip" name="zip" placeholder="Zip Code" required/>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Educational Information -->
+          <div class="form-section">
+            <h3 class="section-title">
+              <i class="fas fa-graduation-cap"></i>
+              Educational Information
+            </h3>
+            
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-university input-icon"></i>
+                <input type="text" id="college" name="college" placeholder="College/University Name" required/>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-book input-icon"></i>
+                <input type="text" id="course" name="course" placeholder="Course/Degree" required/>
+              </div>
+            </div>
+
+            <div class="address-row">
+              <div class="input-group half-width">
+                <div class="input-wrapper">
+                  <i class="fas fa-calendar-alt input-icon"></i>
+                  <input type="text" id="yearOfStudy" name="yearOfStudy" placeholder="Year of Study" required/>
+                </div>
+              </div>
+              <div class="input-group half-width">
+                <div class="input-wrapper">
+                  <i class="fas fa-id-card input-icon"></i>
+                  <input type="text" id="rollNumber" name="rollNumber" placeholder="Roll Number" required/>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- File Uploads Section -->
+          <div class="form-section">
+            <h3 class="section-title">
+              <i class="fas fa-cloud-upload-alt"></i>
+              Document Uploads
+            </h3>
+            
+            <div class="upload-section">
+              <div class="upload-item">
+                <label for="photo" class="upload-label">
+                  <i class="fas fa-camera"></i>
+                  <span>Profile Photo</span>
+                  <small>Upload your recent photograph</small>
+                </label>
+                <input type="file" id="photo" name="photo" accept="image/*" required class="file-input"/>
+                <div class="file-preview" id="photoPreview"></div>
+              </div>
+
+              <div class="upload-item">
+                <label for="cv" class="upload-label">
+                  <i class="fas fa-file-pdf"></i>
+                  <span>CV/Resume</span>
+                  <small>Upload your latest CV or Resume</small>
+                </label>
+                <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required class="file-input"/>
+                <div class="file-preview" id="cvPreview"></div>
+              </div>
+
+              <div class="upload-item">
+                <label for="aktuResult" class="upload-label">
+                  <i class="fas fa-certificate"></i>
+                  <span>AKTU Result</span>
+                  <small>Upload your AKTU result/marksheet</small>
+                </label>
+                <input type="file" id="aktuResult" name="aktuResult" accept=".pdf,.jpg,.jpeg,.png" required class="file-input"/>
+                <div class="file-preview" id="aktuResultPreview"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Information -->
+          <div class="form-section">
+            <h3 class="section-title">
+              <i class="fas fa-info-circle"></i>
+              Additional Information
+            </h3>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-question-circle input-icon"></i>
+                <select id="howDoYouKnowMe" name="howDoYouKnowMe" required>
+                  <option value="">How do you know about Xerse?</option>
+                  <option value="Social Media">Social Media</option>
+                  <option value="Friend">Friend</option>
+                  <option value="College/Work">College/Work</option>
+                  <option value="Website">Website</option>
+                  <option value="Advertisement">Advertisement</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Relation with Tauseef Yusufzai field removed as requested -->
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-heart input-icon"></i>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Why do you want to join Xerse? Tell us about your interests and goals..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <div class="input-wrapper">
+                <i class="fas fa-code input-icon"></i>
+                <textarea
+                  id="skills"
+                  name="skills"
+                  rows="3"
+                  placeholder="Your skills and expertise (Programming languages, technologies, etc.)"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Terms and Conditions -->
+          <div class="form-section">
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                <span class="checkmark"></span>
+                I agree to the <a href="#" class="terms-link">Terms and Conditions</a> and <a href="#" class="terms-link">Privacy Policy</a>
+              </label>
+            </div>
+            
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <span class="checkmark"></span>
+                Subscribe to newsletter for updates and announcements
+              </label>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="submit-section">
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span class="btn-text">
+                <i class="fas fa-paper-plane"></i>
+                Register Now
+              </span>
+              <div class="loading-spinner-btn" style="display: none;"></div>
+            </button>
+          </div>
+        </form>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="success-message hidden">
+          <div class="success-content">
+            <div class="success-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Welcome to the Xerse Family!</h3>
+            <p>Thank you for registering, <span id="registeredName"></span>! 🎉</p>
+            <p>Your unique user ID: <strong><span id="userId"></span></strong></p>
+            <p>We've sent a confirmation email to your registered email address.</p>
+            <div class="success-animation">
+              <div class="confetti"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+          <p>
+            <i class="fas fa-shield-alt"></i>
+            By registering, you agree to our
+            <a href="#" class="footer-link">Terms and Privacy Policy</a>.
+          </p>
+          <p class="copyright">
+            © 2025 Xerse. All rights reserved. | Developed with ❤️
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Background Animation -->
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  </body>
+</html>
